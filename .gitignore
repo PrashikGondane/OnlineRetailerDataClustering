@@ -1,0 +1,18 @@
+
+# Ignore all Excel files
+*.xlsx
+
+
+# Virtual Environments
+env/
+
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# Datasets (Optional, but recommended so you don't push massive CSVs)
+*.csv
+
+# Python Cache
+__pycache__/
+
